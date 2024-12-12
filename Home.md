@@ -48,15 +48,7 @@
 
 ## 4. 코드 파일 설명
 
-### 4.1 img_llm_client.py
-- **역할**: GPT-4를 활용해 텍스트 기반 응답을 생성하는 클라이언트 구현.
-- **주요 클래스**: `GPTClient`
-- **특징**:
-  - 프롬프트 로더를 통해 템플릿 관리.
-  - 환경 변수에서 API 키를 로드하여 모델 초기화.
-- **관련 코드**: [코드 보기](./img_llm_client.py)
-
-### 4.2 image_generation_description_router.py
+### 4.1 image_generation_description_router.py
 - **역할**: 이미지 설명 생성 요청을 처리하는 API 라우터.
 - **주요 기능**:
   - 사용자 입력을 기반으로 이미지 설명 프롬프트를 생성.
@@ -64,7 +56,7 @@
   - `PromptLoader`, `GPTClient`를 사용해 템플릿 기반으로 설명 생성.
 - **관련 코드**: [코드 보기](./image_generation_description_router.py)
 
-### 4.3 image_generation_router.py
+### 4.2 image_generation_router.py
 - **역할**: 텍스트 프롬프트로 이미지를 생성하는 API 라우터.
 - **주요 기능**:
   - 프롬프트 입력을 처리하여 이미지를 생성하고 경로 반환.
@@ -72,7 +64,7 @@
   - 요청과 응답 로그를 기록하여 디버깅 용이.
 - **관련 코드**: [코드 보기](./image_generation_router.py)
 
-### 4.4 image_processing_router.py
+### 4.3 image_processing_router.py
 - **역할**: 업로드된 이미지의 특징 분석 및 결과 반환.
 - **주요 기능**:
   - 이미지 데이터를 처리하여 감정이나 설명을 반환.
@@ -80,7 +72,7 @@
   - 유효하지 않은 입력에 대해 명확한 에러 메시지 반환.
 - **관련 코드**: [코드 보기](./image_processing_router.py)
 
-### 4.5 llm_router.py
+### 4.4 llm_router.py
 - **역할**: 사용자 입력을 기반으로 대화 응답 또는 추천 결과 반환.
 - **주요 기능**:
   - GPT 및 데이터베이스와의 상호작용을 통해 입력 처리.
